@@ -1,0 +1,8 @@
+{
+  "name": "Remix: FlashCard Pro",
+  "description": "An advanced Bento Grid English Learning App with 3D Flashcards, interactive Quizzes, and custom JSON imports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
